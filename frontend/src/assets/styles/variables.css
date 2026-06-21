@@ -1,0 +1,35 @@
+/* =========================================================
+   variables.css
+   Central design tokens for the Premium Car Dealer theme.
+   These mirror the Tailwind config so plain CSS / inline
+   styles (e.g. inside GSAP timelines) can reference them too.
+   ========================================================= */
+
+:root {
+  /* Colors */
+  --color-midnight: #ffffff;
+  --color-charcoal: #f7f4ef;
+  --color-graphite: #ffffff;
+  --color-steel: #e7e2d8;
+  --color-gold: #c99700;
+  --color-gold-light: #d4a017;
+  --color-gold-dark: #9c7f3a;
+  --color-platinum: #5f5f5f;
+  --color-ivory: #111111;
+  --color-electric: #3b82f6;
+  --color-whatsapp: #25d366;
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+
+  /* Motion */
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 0.3s;
+  --duration-base: 0.6s;
+  --duration-slow: 1.2s;
+
+  /* Layout */
+  --container-max: 1440px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+}
